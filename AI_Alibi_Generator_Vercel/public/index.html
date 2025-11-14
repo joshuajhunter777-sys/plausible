@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plausible — Alibi Generator</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="container">
+  <header>
+    <h1>Plausible</h1>
+    <p>Words that get you out of it — naturally.</p>
+  </header>
+
+  <section class="form">
+    <label>Scenario
+      <select id="scenario">
+        <option value="social">Social event</option>
+        <option value="work">Work / Uni</option>
+        <option value="dating">Dating</option>
+        <option value="missed">Missed message / call</option>
+        <option value="custom">Custom</option>
+      </select>
+    </label>
+    <label>Recipient
+      <select id="recipient">
+        <option value="friend">Friend</option>
+        <option value="partner">Partner</option>
+        <option value="boss">Boss</option>
+        <option value="teacher">Teacher</option>
+        <option value="other">Other</option>
+      </select>
+    </label>
+    <label>Tone
+      <select id="tone">
+        <option value="casual">Casual</option>
+        <option value="formal">Formal</option>
+        <option value="apologetic">Apologetic</option>
+        <option value="assertive">Assertive</option>
+      </select>
+    </label>
+    <label>Detail Level
+      <select id="detail">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+    </label>
+    <label>Extra Detail (optional)
+      <input type="text" id="extra" placeholder="e.g., appointment, family">
+    </label>
+    <div class="actions">
+      <button id="generate">Generate</button>
+    </div>
+  </section>
+
+  <section class="result">
+    <h2>Result</h2>
+    <pre id="output">Your excuse will appear here.</pre>
+    <button id="copy">Copy</button>
+  </section>
+
+  <footer>
+    <small>For harmless social situations only. See Terms of Use.</small>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
